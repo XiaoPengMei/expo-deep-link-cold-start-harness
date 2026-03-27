@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Expo Deep Link Cold Start Harness",
+    "slug": "expo-deep-link-cold-start-harness",
+    "plugins": ["expo-router"],
+    "ios": {
+      "associatedDomains": ["applinks:proof-harness.example.com"]
+    },
+    "android": {
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "https",
+              "host": "proof-harness.example.com",
+              "pathPrefix": "/orders"
+            }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        }
+      ]
+    }
+  }
+}
